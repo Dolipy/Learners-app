@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learners – Fun Flashcard Learning</title>
+  <meta name="description"
+    content="Learn flags, animals, fruits, shapes, colors, sports and more every day with Learners – the most fun and colorful flashcard app!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="Learners logo.PNG" type="image/png">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════
+     PAGE 1 — HOMEPAGE
+═══════════════════════════════════════ -->
+  <div id="page-home" class="page active">
+    <nav class="navbar">
+      <div class="logo">🎓 Learners</div>
+      <button class="theme-toggle" id="theme-toggle-home" title="Toggle dark/light mode">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="badge-pill">🌟 Fun · Fast · Free</div>
+        <h1 class="hero-title">Learn Something <span class="highlight">New</span> Every Day!</h1>
+        <p class="hero-sub">Flags, animals, fruits, shapes, colors, sports & more! 20 questions per round, 20 seconds
+          each — how smart are you? 🧠</p>
+        <div class="username-box">
+          <input type="text" id="username-input" class="username-field" placeholder="Enter your name..." maxlength="15"
+            autocomplete="off" />
+          <button class="btn-start" id="btn-start">
+            <span>Start Learning</span><span class="btn-arrow">🚀</span>
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">9</span><span class="stat-label">Categories</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">20</span><span class="stat-label">Questions</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Fun</span></div>
+        </div>
+      </div>
+      <div class="hero-cards">
+        <div class="floating-card card-a">⭐<span>Shapes</span></div>
+        <div class="floating-card card-b">⚽<span>Sports</span></div>
+        <div class="floating-card card-c">🍎<span>Fruits</span></div>
+        <div class="floating-card card-d">🦁<span>Animals</span></div>
+      </div>
+    </section>
+
+    <section class="how-section">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-icon">🗂️</div>
+          <h3>Pick a Category</h3>
+          <p>Choose from 9 exciting categories like flags, sports, shapes, colors & more!</p>
+        </div>
+        <div class="step-card">
+          <div class="step-icon">🔤</div>
+          <h3>Type Your Answer</h3>
+          <p>Fill in the letter boxes — one box per letter. Spelling counts!</p>
+        </div>
+        <div class="step-card">
+          <div class="step-icon">⚡</div>
+          <h3>Beat the Clock</h3>
+          <p>You have 20 seconds per question. Think fast!</p>
+        </div>
+        <div class="step-card">
+          <div class="step-icon">🌟</div>
+          <h3>Earn Fun Facts</h3>
+          <p>Every 5 correct answers unlocks a surprising fun fact!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <h2 class="section-title">What Learners Say 💬</h2>
+      <div class="reviews-ticker">
+        <div class="reviews-track">
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"My kids love picking different categories! The shapes section is their favourite!"</p>
+            <div class="reviewer">👩 Sarah M. — Parent</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"The trivia questions after identifying are so clever. I feel smarter every time I play!"</p>
+            <div class="reviewer">👨 James K. — Student</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Best flashcard app I've used. The sports category is amazing for football fans!"</p>
+            <div class="reviewer">🧒 Priya L. — Age 12</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"I use it every morning. The fun facts that pop up are genuinely surprising!"</p>
+            <div class="reviewer">👴 Robert T. — Retired Teacher</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"The letter-box format is genius! My daughter learned all the country flags in two weeks!"</p>
+            <div class="reviewer">👩‍🎓 Amara D. — University Student</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Love the colors category! I never knew so many cool facts about colors before!"</p>
+            <div class="reviewer">🧒 Liam F. — Age 10</div>
+          </div>
+          <!-- duplicates for scroll -->
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"My kids love picking different categories! The shapes section is their favourite!"</p>
+            <div class="reviewer">👩 Sarah M. — Parent</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"The trivia questions after identifying are so clever. I feel smarter every time I play!"</p>
+            <div class="reviewer">👨 James K. — Student</div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Best flashcard app I've used. The sports category is amazing for football fans!"</p>
+            <div class="reviewer">🧒 Priya L. — Age 12</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>🎓 Learners — Making learning fun, one flashcard at a time 💡</p>
+    </footer>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+     PAGE 2 — CATEGORY SELECTION
+═══════════════════════════════════════ -->
+  <div id="page-categories" class="page">
+
+    <!-- Header -->
+    <div class="cat-header">
+      <button class="btn-ghost" id="btn-cat-back">← Home</button>
+      <button class="theme-toggle" id="theme-toggle-cat" title="Toggle dark/light mode">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+
+    <!-- Profile & Greeting -->
+    <div class="cat-profile-wrap">
+      <div class="cat-avatar">🧑‍🎓</div>
+      <div class="cat-info">
+        <p class="cat-greeting">Hey, <span id="current-username">Explorer</span>! 👋</p>
+        <p class="cat-subtitle">What will you learn today?</p>
+      </div>
+      <div class="cat-score-badge">⭐ <span id="session-score">0</span></div>
+    </div>
+
+    <!-- Motivation card -->
+    <div class="motivation-card">
+      <div class="motivation-text">
+        <p class="motivation-label">Today's motto</p>
+        <p class="motivation-quote" id="daily-quote">"Learning makes you unstoppable! 🚀"</p>
+      </div>
+      <div class="motivation-mascot">🦉</div>
+    </div>
+
+    <!-- Category Grid -->
+    <p class="pick-label">Choose a Category</p>
+    <div class="categories-grid" id="categories-grid">
+
+      <div class="cat-card" data-category="flags">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#BBDEFB,#E3F2FD)">
+          <span class="cat-card-icon">🌍</span>
+        </div>
+        <p class="cat-card-name">Flags</p>
+      </div>
+
+      <div class="cat-card" data-category="animals">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#FFE0B2,#FFF3E0)">
+          <span class="cat-card-icon">🦁</span>
+        </div>
+        <p class="cat-card-name">Animals</p>
+      </div>
+
+      <div class="cat-card" data-category="fruits">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#C8E6C9,#E8F5E9)">
+          <span class="cat-card-icon">🍎</span>
+        </div>
+        <p class="cat-card-name">Fruits</p>
+      </div>
+
+      <div class="cat-card" data-category="colors">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#F8BBD9,#FCE4EC)">
+          <span class="cat-card-icon">🎨</span>
+        </div>
+        <p class="cat-card-name">Colors</p>
+      </div>
+
+      <div class="cat-card" data-category="shapes">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#E1BEE7,#F3E5F5)">
+          <span class="cat-card-icon">🔷</span>
+        </div>
+        <p class="cat-card-name">Shapes</p>
+      </div>
+
+      <div class="cat-card" data-category="sports">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#FFCDD2,#FFEBEE)">
+          <span class="cat-card-icon">⚽</span>
+        </div>
+        <p class="cat-card-name">Sports</p>
+      </div>
+
+      <div class="cat-card" data-category="birds">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#B2EBF2,#E0F7FA)">
+          <span class="cat-card-icon">🐦</span>
+        </div>
+        <p class="cat-card-name">Birds</p>
+      </div>
+
+      <div class="cat-card" data-category="veggies">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#DCEDC8,#F1F8E9)">
+          <span class="cat-card-icon">🥦</span>
+        </div>
+        <p class="cat-card-name">Veggies</p>
+      </div>
+
+      <div class="cat-card cat-card-mix" data-category="all">
+        <div class="cat-card-icon-wrap" style="background:linear-gradient(135deg,#FFF9C4,#FFFDE7)">
+          <span class="cat-card-icon">🎲</span>
+        </div>
+        <p class="cat-card-name">Mix All!</p>
+      </div>
+
+    </div>
+
+    <!-- Leaderboard Card -->
+    <div class="leaderboard-section">
+      <div class="leaderboard-card">
+        <div class="leaderboard-header">
+          <h3>🏆 Leaderboard (Stars)</h3>
+          <button class="btn-clear-lb" id="btn-clear-lb" title="Clear scores">🗑️ Reset</button>
+        </div>
+        <div class="leaderboard-list" id="leaderboard-list">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+     PAGE 3 — GAME SCREEN
+═══════════════════════════════════════ -->
+  <div id="page-game" class="page">
+    <div class="game-header">
+      <button class="btn-back" id="btn-back">← Home</button>
+      <div class="game-meta">
+        <span class="question-counter" id="question-counter">Q 1 / 20</span>
+        <span class="category-badge" id="category-badge">🦁 Animal</span>
+      </div>
+      <button class="theme-toggle" id="theme-toggle-game">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <!-- Streak indicator -->
+    <div class="streak-wrap">
+      <span class="streak-label">Streak:</span>
+      <div class="streak-dots" id="streak-dots">
+        <span class="s-dot" id="sd1"></span>
+        <span class="s-dot" id="sd2"></span>
+        <span class="s-dot" id="sd3"></span>
+        <span class="s-dot" id="sd4"></span>
+        <span class="s-dot" id="sd5"></span>
+      </div>
+      <span class="streak-tip">★ Fun fact every 5!</span>
+    </div>
+
+    <!-- Lives & Stars Indicator -->
+    <div class="lives-score-bar">
+      <div class="lives-wrap">
+        <span class="lives-label">LIVES:</span>
+        <div class="hearts-container" id="hearts-container">
+          <span class="heart-icon active" id="heart-1">❤️</span>
+          <span class="heart-icon active" id="heart-2">❤️</span>
+          <span class="heart-icon active" id="heart-3">❤️</span>
+        </div>
+      </div>
+      <div class="stars-wrap">
+        <span class="stars-label">STARS:</span>
+        <span class="stars-count" id="stars-count">⭐ 0</span>
+      </div>
+    </div>
+
+    <!-- Timer -->
+    <div class="timer-wrap">
+      <svg class="timer-ring" viewBox="0 0 80 80">
+        <circle class="ring-bg" cx="40" cy="40" r="34" />
+        <circle class="ring-fill" id="ring-fill" cx="40" cy="40" r="34" />
+      </svg>
+      <span class="timer-text" id="timer-text">20</span>
+    </div>
+
+    <!-- Flashcard -->
+    <div class="flashcard-wrap">
+      <div class="flashcard" id="flashcard">
+        <div class="flashcard-image" id="flashcard-image">🦁</div>
+        <div class="flashcard-label" id="flashcard-label">What is this? 🤔</div>
+      </div>
+    </div>
+
+    <div class="phase-indicator">
+      <span class="phase-dot active" id="phase-dot-1"></span>
+      <span class="phase-dot" id="phase-dot-2"></span>
+    </div>
+
+    <!-- Phase 1: Identification -->
+    <div class="answer-section" id="answer-phase1">
+      <div class="tries-info" id="tries-info">Try <span id="try-num">1</span> of 5</div>
+      <div class="letter-boxes" id="letter-boxes"></div>
+      <div class="answer-feedback" id="answer-feedback"></div>
+      <button class="btn-submit" id="btn-submit-p1">Check ✓</button>
+    </div>
+
+    <!-- Phase 2: Trivia -->
+    <div class="answer-section hidden" id="answer-phase2">
+      <div class="trivia-question-wrap">
+        <div class="trivia-badge">🎯 Bonus Trivia!</div>
+        <p class="trivia-question" id="trivia-question">Loading...</p>
+      </div>
+      <div class="trivia-hint" id="trivia-hint"></div>
+      <div class="trivia-input-wrap">
+        <input type="text" class="trivia-input" id="trivia-input" placeholder="Type your answer…" autocomplete="off" />
+        <button class="btn-submit" id="btn-submit-p2">Check ✓</button>
+      </div>
+      <div class="answer-feedback" id="trivia-feedback"></div>
+      <button class="btn-next hidden" id="btn-next">Next Question →</button>
+    </div>
+
+    <!-- Revealed Answer -->
+    <div class="revealed-answer hidden" id="revealed-answer">
+      <p>💡 The answer was: <strong id="revealed-text"></strong></p>
+      <button class="btn-next" id="btn-next-revealed">Next Question →</button>
+    </div>
+
+    <div class="score-display">Score: <span id="score-display">0</span></div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+     FUN FACT MODAL
+═══════════════════════════════════════ -->
+  <div id="fun-fact-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-stars">✨ ⭐ ✨</div>
+      <div class="modal-streak-badge">🔥 5 Correct in a Row!</div>
+      <div class="modal-emoji">🌟</div>
+      <h2 class="modal-title">Did You Know?</h2>
+      <p class="modal-fact" id="modal-fact-text">Loading…</p>
+      <button class="btn-continue" id="btn-continue">Awesome! Continue 🚀</button>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+     PAGE 4 — RESULTS SCREEN
+═══════════════════════════════════════ -->
+  <div id="page-results" class="page">
+    <div class="results-wrap">
+      <div class="results-emoji" id="results-emoji">🏆</div>
+      <h2 class="results-title" id="results-title">Amazing Work!</h2>
+      <p class="results-sub" id="results-sub">You finished the round!</p>
+      <div class="score-card">
+        <div class="score-item"><span class="score-label">Total Score</span><span class="score-value"
+            id="final-score">0</span></div>
+        <div class="score-item"><span class="score-label">Correct IDs</span><span class="score-value"
+            id="final-correct">0</span></div>
+        <div class="score-item"><span class="score-label">Trivia Correct</span><span class="score-value"
+            id="final-trivia">0</span></div>
+        <div class="score-item"><span class="score-label">Fun Facts</span><span class="score-value"
+            id="final-facts">0</span></div>
+      </div>
+      <div class="results-message" id="results-message"></div>
+      <div class="results-buttons">
+        <button class="btn-start" id="btn-play-again">Play Again 🔄</button>
+        <button class="btn-ghost-lg" id="btn-change-cat">Change Category 🗂️</button>
+        <button class="btn-home" id="btn-results-home">Home 🏠</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
